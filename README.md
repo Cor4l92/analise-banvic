@@ -303,7 +303,7 @@ Este projeto está aberto para:
 **Sandro Luis de Paula Junior**
 🎓 *Especialista em Engenharia de Analytics \& Business Intelligence*
 
-- 📧 **Email**: (removido)
+- 📧 **Email**: [EMAIL REDACTED]
 - 💼 **LinkedIn**: [Perfil Profissional](https://linkedin.com/in/seu-perfil)
 - 🐱 **GitHub**: [@Cor4l92](https://github.com/Cor4l92)
 - 📱 **Telefone**: (removido)
